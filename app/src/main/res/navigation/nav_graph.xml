@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.smartsilence.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.example.smartsilence.ScheduleFragment"
+        android:label="Schedule" />
+
+    <fragment
+        android:id="@+id/locationFragment"
+        android:name="com.example.smartsilence.LocationFragment"
+        android:label="Map" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.smartsilence.ProfileFragment"
+        android:label="Profile">
+        <action
+            android:id="@+id/action_profile_to_settings"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.smartsilence.SettingsFragment"
+        android:label="Settings" />
+</navigation>

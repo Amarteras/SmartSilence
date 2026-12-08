@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary App Colors -->
+    <color name="primaryBlue">#0066CC</color>
+    <color name="primaryBlueDark">#0055AA</color>
+    <color name="grayText">#808080</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Switch Colors -->
+    <color name="blue_switch_thumb">#0066CC</color>
+    <color name="blue_switch_track">#B3D9FF</color>
+
+    <!-- Additional Colors -->
+    <color name="background_light">#F5F7FA</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+</resources>

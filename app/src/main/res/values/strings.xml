@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">SmartSilence</string>
+    <string name="profile">Profile</string>
+    <string name="google_maps_key"><![CDATA[AIzaSyDElWhdRWYQYQYqA3aRfAyjXaj51DD5l10qc]]></string>
+    <string name="settings">Settings</string>
+
+    <string name="onboarding_title">Welcome to SmartSilence</string>
+    <string name="onboarding_ok">Got it</string>
+    <string name="onboarding_message">Here’s how to use the app:\n\n• Schedule: add your class times so SmartSilence can auto-mute.\n• Location: save places (e.g., library) to mute when you are nearby.\n• Profile: view your account and open Settings.\n• Settings: enable Auto‑Mute / Location‑Based features and Manual Override.\n\nTip: If muting doesn’t work, allow “Do Not Disturb” access when asked.</string>
+
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_finish">Finish</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <string name="onboarding_step_home_title">Home</string>
+    <string name="onboarding_step_home_message">This is your Home page. It shows today’s classes and important status.</string>
+
+    <string name="onboarding_step_schedule_title">Schedule</string>
+    <string name="onboarding_step_schedule_message">Add your class schedule here. SmartSilence uses this to auto-mute during class time.</string>
+
+    <string name="onboarding_step_location_title">Map</string>
+    <string name="onboarding_step_location_message">Save locations (like library/lecture hall). When you are near a saved location, SmartSilence can mute automatically.</string>
+
+    <string name="onboarding_step_profile_title">Profile</string>
+    <string name="onboarding_step_profile_message">View or update your profile and open Settings. You can also log out from here.</string>
+
+</resources>

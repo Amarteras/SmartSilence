@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="label_name" type="id"/>
+    <item name="label_matric" type="id"/>
+    <item name="label_email" type="id"/>
+    <item name="label_phone" type="id"/>
+    <item name="label_semester" type="id"/>
+    <item name="label_course" type="id"/>
+    <item name="label_faculty" type="id"/>
+    <item name="label_campus" type="id"/>
+    <item name="fragment_container" type="id" />
+</resources>
