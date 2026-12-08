@@ -1,8 +1,8 @@
-\# SmartSilence
+# SmartSilence
 
 
 
-\### Smart Classroom Silent Mode Scheduler
+### Smart Classroom Silent Mode Scheduler
 
 
 
@@ -14,23 +14,23 @@ The application helps students avoid disturbing lectures by automatically switch
 
 
 
-\## Key Features
+## Key Features
 
 
 
-\- \*\*Automatic Silent Mode\*\* – Automatically switches the phone to silent mode based on configured class schedules.
+- **Automatic Silent Mode** – Automatically switches the phone to silent mode based on configured class schedules.
 
-\- \*\*Class Schedule Management\*\* – Create and manage class schedules based on time and subject.
+- **Class Schedule Management** – Create and manage class schedules based on time and subject.
 
-\- \*\*Location-Based Automation\*\* – Set a specific geographical area for each class to trigger silent mode.
+- **Location-Based Automation** – Set a specific geographical area for each class to trigger silent mode.
 
-\- \*\*Automatic Sound Restoration\*\* – Restores the phone's sound profile when the scheduled class ends or the user leaves the designated location.
+- **Automatic Sound Restoration** – Restores the phone's sound profile when the scheduled class ends or the user leaves the designated location.
 
-\- \*\*Flexible Scheduling\*\* – Configure different schedules for different subjects and classroom locations.
+- **Flexible Scheduling** – Configure different schedules for different subjects and classroom locations.
 
 
 
-\## Project Objective
+## Project Objective
 
 
 
@@ -42,83 +42,83 @@ Instead of manually switching between silent and normal modes before and after e
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
-\*\*Programming Language\*\*
+**Programming Language**
 
-\- Java
-
-
-
-\*\*Development Tools\*\*
-
-\- Android Studio
-
-\- Android SDK
-
-\- Gradle (Kotlin DSL)
+- Java
 
 
 
-\*\*Database\*\*
+**Development Tools**
 
-\- SQLite
+- Android Studio
 
+- Android SDK
 
-
-\*\*Libraries and APIs\*\*
-
-\- AndroidX WorkManager
-
-\- Google Play Services Location API
-
-\- OSMDroid
-
-\- AndroidX Navigation
-
-\- AndroidX AppCompat
-
-\- Material Components
-
-\- Android NotificationManager
-
-\- Android AlarmManager
+- Gradle (Kotlin DSL)
 
 
 
-\## How It Works
+**Database**
+
+- SQLite
 
 
 
-1\. Create a class schedule.
+**Libraries and APIs**
 
-2\. Enter the subject and class time.
+- AndroidX WorkManager
 
-3\. Set the geographical location of the classroom.
+- Google Play Services Location API
 
-4\. Enable the schedule.
+- OSMDroid
 
-5\. SmartSilence manages the phone's sound profile according to the configured schedule and location.
+- AndroidX Navigation
 
+- AndroidX AppCompat
 
+- Material Components
 
-\## Use Cases
+- Android NotificationManager
 
-
-
-\- University students attending lectures.
-
-\- Students attending classes in different buildings.
-
-\- Users who want automatic silent mode based on time and location.
-
-\- Anyone who wants to reduce phone distractions during scheduled activities.
+- Android AlarmManager
 
 
 
-\## Installation
+## How It Works
+
+
+
+1. Create a class schedule.
+
+2. Enter the subject and class time.
+
+3. Set the geographical location of the classroom.
+
+4. Enable the schedule.
+
+5. SmartSilence manages the phone's sound profile according to the configured schedule and location.
+
+
+
+## Use Cases
+
+
+
+- University students attending lectures.
+
+- Students attending classes in different buildings.
+
+- Users who want automatic silent mode based on time and location.
+
+- Anyone who wants to reduce phone distractions during scheduled activities.
+
+
+
+## Installation
 
 
 
@@ -134,19 +134,19 @@ git clone https://github.com/Amarteras/SmartSilence.git
 
 
 
-1\. Open Android Studio.
+1. Open Android Studio.
 
-2\. Select \*\*Open\*\* and choose the cloned project folder.
+2. Select **Open** and choose the cloned project folder.
 
-3\. Allow Gradle to sync.
+3. Allow Gradle to sync.
 
-4\. Connect an Android device or start an emulator.
+4. Connect an Android device or start an emulator.
 
-5\. Build and run the application.
+5. Build and run the application.
 
 
 
-\## Permissions
+## Permissions
 
 
 
@@ -154,19 +154,19 @@ Depending on the implemented features and Android version, the application may r
 
 
 
-\- Location access.
+- Location access.
 
-\- Background location access for location-based automation, if required by the implementation.
+- Background location access for location-based automation, if required by the implementation.
 
-\- Do Not Disturb access or notification policy access for silent mode management.
+- Do Not Disturb access or notification policy access for silent mode management.
 
-\- Exact alarm access for scheduled tasks.
+- Exact alarm access for scheduled tasks.
 
-\- Notification permission for displaying notifications.
+- Notification permission for displaying notifications.
 
 
 
-\## Project Status
+## Project Status
 
 
 
@@ -174,19 +174,19 @@ This project is developed as an Android application project. Features and compat
 
 
 
-\## Developer
+## Developer
 
 
 
-\*\*Amarteras\*\*
+**Amarteras**
 
 
 
-GitHub: \[@Amarteras](https://github.com/Amarteras)
+GitHub: [@Amarteras](https://github.com/Amarteras)
 
 
 
-\---
+---
 
 
 
